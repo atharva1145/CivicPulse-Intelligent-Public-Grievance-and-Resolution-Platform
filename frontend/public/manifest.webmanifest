@@ -1,0 +1,9 @@
+{
+  "name": "CivicPulse Pune — Public Grievance & Resolution",
+  "short_name": "CivicPulse Pune",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": []
+}
